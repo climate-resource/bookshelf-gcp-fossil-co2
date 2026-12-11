@@ -1,0 +1,11 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v0.7.0
+_src_path: https://github.com/climate-resource/copier-bookshelf-dataset.git
+author: Jared Lewis
+author_email: jared.lewis@climate-resource.com
+dataset_description: National fossil CO2 emissions from the Global Carbon Project,
+    by fuel, in absolute terms and per capita.
+dataset_name: gcp-fossil-co2
+dataset_name_human: GCP fossil CO2 emissions by country
+extra_recipes: []
+project_url: https://github.com/climate-resource/bookshelf-gcp-fossil-co2
