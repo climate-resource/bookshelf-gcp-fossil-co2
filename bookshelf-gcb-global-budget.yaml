@@ -58,27 +58,7 @@ books:
     release_url: https://meta.icos-cp.eu/objects/qSjPBsV1drZnYdH-yCJMmkGn
     methodology_url: https://doi.org/10.5194/essd-18-3211-2026
     citation: >-
-      Friedlingstein, P., O'Sullivan, M., Jones, M. W., Andrew, R. M., Bakker, D. C. E., Hauck, J.,
-      Landschützer, P., Le Quéré, C., Li, H., Luijkx, I. T., Peters, G. P., Peters, W., Pongratz, J.,
-      Schwingshackl, C., Sitch, S., Canadell, J. G., Ciais, P., Aas, K., Alin, S. R., Anthoni, P., Barbero,
-      L., Bates, N. R., Bellouin, N., Benoit-Cattin, A., Berghoff, C. F., Bernardello, R., Bopp, L., Brasika,
-      I. Mandhara, Chamberlain, M. A., Chandra, N., Chevallier, F., Chini, L. P., Collier, N. O., Colligan, T.
-      H., Cronin, M., Djeutchouang, L. M., Dou, X., Enright, M. P., Enyo, K., Erb, M., Evans, W., Feely, R.
-      A., Feng, L., Ford, D. J., Foster, A., Fransner, F., Gasser, T., Gehlen, M., Gkritzalis, T., Goncalves
-      De Souza, J., Grassi, G., Gregor, L., Gruber, N., Guenet, B., Gürses, Ö., Harrington, K., Harris, I.,
-      Heinke, J., Hurtt, G. C., Iida, Y., Ilyina, T., Ito, A., Jacobson, A. R., Jain, A. K., Jarníková, T.,
-      Jersild, A., Jiang, F., Jones, S. D., Kato, E., Keeling, R. F., Klein Goldewijk, K., Knauer, J., Kong,
-      Y., Korsbakken, J., Koven, C., Kunimitsu, T., Lan, X., Liu, J., Liu, Z., Liu, Z., Lo Monaco, C., Ma, L.,
-      Marland, G., McGuire, P. C., McKinley, G. A., Melton, J. R., Monacci, N., Monier, E., Morgan, E. J.,
-      Munro, D. R., Müller, J. D., Nakaoka, S., Nayagam, L. R., Niwa, Y., Nutzel, T., Olsen, A., Omar, A. M.,
-      Pan, N., Pandey, S., Pierrot, D., Qin, Z., Regnier, P., Rehder, G., Resplandy, L., Roobaert, A., Rosan,
-      T. M., Rödenbeck, C., Schwinger, J., Skjelvan, I., Smallman, T. Luke, Spada, V., Sreeush, M., Sun, Q.,
-      Sutton, A. J., Sweeney, C., Swingedouw, D., Séférian, R., Takao, S., Tatebe, H., Tian, H., Tian, X.,
-      Tilbrook, B., Tsujino, H., Tubiello, F., van Ooijen, E., van der Werf, G. R., van de Velde, S. J.,
-      Walker, A. P., Wanninkhof, R., Yang, X., Yuan, W., Yue, X., Zeng, J.: Global Carbon Budget 2025, Earth
-      Syst. Sci. Data, 18, 3211-3288, https://doi.org/10.5194/essd-18-3211-2026, 2026. Data: Global Carbon
-      Project, Supplemental data of Global Carbon Budget 2025, ICOS-ERIC Carbon Portal [data set],
-      https://doi.org/10.18160/GCP-2025, 2026.
+      Friedlingstein, P., et al.: Global Carbon Budget 2025, Earth Syst. Sci. Data, 18, 3211-3288, https://doi.org/10.5194/essd-18-3211-2026, 2026. Data: Global Carbon Project, Supplemental data of Global Carbon Budget 2025, ICOS-ERIC Carbon Portal [data set], https://doi.org/10.18160/GCP-2025, 2026.
     license: CC-BY-4.0
     resources:
       budget:
@@ -93,28 +73,7 @@ books:
     release_url: https://meta.icos-cp.eu/objects/tGBR0_JV6zn3TGDzwaIEUNNn
     methodology_url: https://doi.org/10.5194/essd-2026-895
     citation: >-
-      Friedlingstein, P., O'Sullivan, M., Andrew, R.M., Hauck, J., Jones, M.W., Landschützer, P., Le Quéré,
-      C., Li, H., Luijkx, I.T., Olsen, A., Peters, G.P., Peters, W., Pongratz, J., Schwingshackl, C., Sitch,
-      S., Canadell, J.G., Ciais, P., Aas, K., Alin, S.R., Arora, V., Bates, N.R., Bedard, K., Martin Belda,
-      D., Bellouin, N., Benoit-Cattin, A., Berghoff, C.F., Berthet, S., Bopp, L., Brasika, I.B.M., Burke, E.,
-      Casse, L., Chamberlain, M.A., Chevallier, F., Chini, L.P., Cronin, M., Curless, S.E., DeVries, T.,
-      Ehmen, T., Enright, M.P., Enyo, K., Erb, M., Evans, W., Fay, A.R., Felzer, B., Ford, D.J., Foster, A.,
-      Fransner, F., Fransson, A., Friedman, A., Gasser, T., Gehlen, M., Gkritzalis, T., Grassi, G., Gregor,
-      L., Gruber, N., Gürses, Ö., Hao, W., Harrington, K., Heinke, J., Hurtt, G.C., Ilyina, T., Ito, A.,
-      Jacobson, A.R., Jain, A.K., Janardanan, R.R., Jarníková, T., Jersild, A., Jiang, F., Jin, Z., Kamb, L.,
-      Kato, E., Keeling, R.F., Klein Goldewijk, K., Knauer, J., Korsbakken, J.I., Kunimitsu, T., Lan, X.,
-      Lapin, V., Lauvset, S.K., Le Chevère, S., Lee, W., Liao, E., Liu, J., Liu, Z., Luyssaert, S., Ma, L.,
-      Maity, S., Marland, G., McGuire, P.C., Metzl, N., Mignot, J., Monacci, N.M., Morgan, E.J., Müller, J.D.,
-      Munro, D.R., Muramatsu, M., Nakaoka, S., Neill, C., Nützel, T., Olivier, L., Osborn, T., Padín, X.A.,
-      Palmer, P.I., Pandey, S., Pierrot, D., Poulter, B., Qin, Z., Qiu, Y., Rehder, G., Resplandy, L.,
-      Rödenbeck, C., Roobaert, A., Rosan, T.M., Rossi, S., Schwinger, J., Seeberg, G., Séférian, R., Shadwick,
-      E.H., Skjelvan, I., Slominska-Durdasiak, K., Smallman, T.Luke, Sreeush, M.G, Sun, Q., Sutton, A.J.,
-      Sweeney, C., Takao, S., Tatebe, H., Terhaar, J., Tian, H., Tilbrook, B., Toyoda, T., Triñanes, J.A.,
-      Tubiello, F., van der Werf, G.R., van der Woude, A., van de Velde, S.J., Walker, A.P., Wanninkhof, R.,
-      Yang, X., Yuan, W., Yue, X., Zeng, J., Zheng, N., and Zheng, B.: Supplemental data of the Global Carbon
-      Budget 2026, ICOS-ERIC Carbon Portal [data set], https://doi.org/10.18160/GCP-2026, 2026. Described in:
-      Global Carbon Budget 2026, Earth Syst. Sci. Data Discuss. [preprint],
-      https://doi.org/10.5194/essd-2026-895, in review, 2026.
+      Friedlingstein, P., et al.: Supplemental data of the Global Carbon Budget 2026, ICOS-ERIC Carbon Portal [data set], https://doi.org/10.18160/GCP-2026, 2026. Described in: Global Carbon Budget 2026, Earth Syst. Sci. Data Discuss. [preprint], https://doi.org/10.5194/essd-2026-895, in review, 2026.
     license: CC-BY-4.0
     resources:
       budget:
