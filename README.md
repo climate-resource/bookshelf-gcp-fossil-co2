@@ -1,6 +1,11 @@
-# GCP fossil CO2 emissions by country
+# Global Carbon Project datasets
 
-National fossil CO2 emissions from the Global Carbon Project, by fuel, in absolute terms and per capita.
+This feedstock builds two Bookshelf volumes from Global Carbon Project data:
+
+- `gcp-fossil-co2` (`bookshelf.yaml`, `build.py`): national fossil CO2 emissions by fuel,
+  in absolute terms and per capita.
+- `gcb-global-budget` (`bookshelf-gcb-global-budget.yaml`, `build-gcb-global-budget.py`):
+  the Global Carbon Budget's yearly global sources and sinks.
 
 This repository is a feedstock containing code that turns upstream data into books on the
 [bookshelf](https://github.com/climate-resource/bookshelf).
@@ -26,6 +31,13 @@ Then build one version of the dataset:
 
 `VERSION` picks one entry from `books:` in the recipe.
 The result lands in `bundle/2026v11` and is then validated.
+`make run` builds `bookshelf.yaml` only, so build the other recipe directly:
+
+```bash
+   uv run bookshelf record --force --recipe bookshelf-gcb-global-budget.yaml --book 2026_v0.1 --bundle bundle/gcb-global-budget/2026_v0.1
+   uv run bookshelf validate bundle/gcb-global-budget/2026_v0.1
+```
+
 This does not upload the result, but can be inspected locally.
 
 ## Publishing
