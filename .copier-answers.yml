@@ -7,5 +7,6 @@ dataset_description: National fossil CO2 emissions from the Global Carbon Projec
     by fuel, in absolute terms and per capita.
 dataset_name: gcp-fossil-co2
 dataset_name_human: GCP fossil CO2 emissions by country
-extra_recipes: []
+extra_recipes:
+- gcb-global-budget
 project_url: https://github.com/climate-resource/bookshelf-gcp-fossil-co2

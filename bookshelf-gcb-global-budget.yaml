@@ -1,0 +1,81 @@
+# The recipe carries every fact about the books this feedstock produces.
+# Format: https://github.com/climate-resource/bookshelf/blob/main/docs/explanation/recipe-format.md
+volume:
+  name: gcb-global-budget
+  maintainers:
+    - name: Jared Lewis
+      email: jared.lewis@climate-resource.com
+  keywords:
+    - co2
+    - carbon-budget
+    - global
+    - sources-and-sinks
+    - ocean-sink
+    - land-sink
+    - land-use-change
+    - fossil-co2
+    - historical
+    - global-carbon-budget
+    - global-carbon-project
+  update_cadence: annual
+
+defaults:
+  title: "Global Carbon Budget: global sources and sinks"
+  description: >-
+    Yearly global CO2 budget from the Global Carbon Project: fossil and land-use change emissions,
+    atmospheric growth, ocean, land and cement carbonation sinks, and the budget imbalance, from 1959.
+  publisher: Global Carbon Project
+  publisher_url: https://globalcarbonbudget.org/
+  homepage_url: https://globalcarbonbudget.org/
+  authors:
+    - name: Friedlingstein, Pierre
+      affiliation: University of Exeter
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  visibility: public
+  intended_uses: >-
+    Global annual CO2 sources and sinks for carbon-cycle context, remaining-budget and attribution work,
+    and as a global benchmark for emissions datasets.
+  limitations: >-
+    Global totals only, from 1959. The separate historical series from 1750 is excluded.
+    Values are in GtC/yr: multiply by 3.664 for GtCO2/yr, or by 3664 to compare with gcp-fossil-co2 in Mt CO2/yr.
+    The fossil series excludes cement carbonation, which is reported as its own sink.
+    The last year of each release is a projection, with the budget imbalance set to 0.
+    Each release revises history, so compare across releases with care.
+    The Global Carbon Project asks users to acknowledge it as responsible for the Global Carbon Budget.
+  resources:
+    budget:
+      type: tabular
+
+build:
+  notebook: build-gcb-global-budget.py
+
+books:
+  - version: "2025_v1.0"
+    description: >-
+      Global Carbon Budget 2025, version 1.0 of its data supplement. Covers 1959 to 2024.
+    doi: 10.18160/GCP-2025
+    release_date: 2026-05-17
+    release_url: https://meta.icos-cp.eu/objects/qSjPBsV1drZnYdH-yCJMmkGn
+    methodology_url: https://doi.org/10.5194/essd-18-3211-2026
+    citation: >-
+      Friedlingstein, P., et al.: Global Carbon Budget 2025, Earth Syst. Sci. Data, 18, 3211-3288, https://doi.org/10.5194/essd-18-3211-2026, 2026. Data: Global Carbon Project, Supplemental data of Global Carbon Budget 2025, ICOS-ERIC Carbon Portal [data set], https://doi.org/10.18160/GCP-2025, 2026.
+    license: CC-BY-4.0
+    resources:
+      budget:
+        uri: https://data.icos-cp.eu/licence_accept?ids=%5B%22qSjPBsV1drZnYdH-yCJMmkGn%22%5D
+        sha256: a928cf06c57576b66761d1fec8224c9a41a781eb63442afc03ba902858dd64a9
+  - version: "2026_v0.1"
+    description: >-
+      Global Carbon Budget 2026, version 0.1 of its data supplement.
+      Covers 1959 to 2025, plus a projection for 2026.
+    doi: 10.18160/GCP-2026
+    release_date: 2026-11-10
+    release_url: https://meta.icos-cp.eu/objects/tGBR0_JV6zn3TGDzwaIEUNNn
+    methodology_url: https://doi.org/10.5194/essd-2026-895
+    citation: >-
+      Friedlingstein, P., et al.: Supplemental data of the Global Carbon Budget 2026, ICOS-ERIC Carbon Portal [data set], https://doi.org/10.18160/GCP-2026, 2026. Described in: Global Carbon Budget 2026, Earth Syst. Sci. Data Discuss. [preprint], https://doi.org/10.5194/essd-2026-895, in review, 2026.
+    license: CC-BY-4.0
+    resources:
+      budget:
+        uri: https://data.icos-cp.eu/licence_accept?ids=%5B%22tGBR0_JV6zn3TGDzwaIEUNNn%22%5D
+        sha256: b46051d3f255eb39f74c60f3c1a20450d36795a34865bb2dfb90949c0bf3e4a2
