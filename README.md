@@ -21,11 +21,11 @@ Install the local virtual environment:
 Then build one version of the dataset:
 
 ```bash
-   make run VERSION=v0.1.0
+   make run VERSION=2026v11
 ```
 
 `VERSION` picks one entry from `books:` in the recipe.
-The result lands in `bundle/v0.1.0` and is then validated.
+The result lands in `bundle/2026v11` and is then validated.
 This does not upload the result, but can be inspected locally.
 
 ## Publishing
