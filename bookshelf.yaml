@@ -3,40 +3,89 @@
 volume:
   name: gcp-fossil-co2
   maintainers:
-    - name: "Jared Lewis"
+    - name: Jared Lewis
       email: jared.lewis@climate-resource.com
   keywords:
-    - gcp-fossil-co2
+    - co2
+    - fossil-co2
+    - emissions
+    - national
+    - historical
+    - global-carbon-budget
+    - global-carbon-project
+  update_cadence: annual
 
-# Defaults for every book
-# Any overrides for a specific book win
 defaults:
-  title: "GCP fossil CO2 emissions by country"
-  description: "National fossil CO2 emissions from the Global Carbon Project, by fuel, in absolute terms and per capita."
-  publisher: Climate Resource
-  repository_url: https://github.com/climate-resource/bookshelf-gcp-fossil-co2
-  visibility: public
+  title: GCP fossil CO2 emissions by country
+  description: >-
+    National fossil CO2 emissions from the Global Carbon Project, by fuel
+    (coal, oil, gas, cement, flaring, other) from 1750, in absolute terms and per capita.
+    The national data behind the annual Global Carbon Budget.
+  publisher: Global Carbon Project
+  publisher_url: https://www.globalcarbonproject.org/
+  homepage_url: https://doi.org/10.5281/zenodo.5569234
   authors:
-    - name: "Jared Lewis"
-      email: jared.lewis@climate-resource.com
+    - name: Andrew, Robbie M.
+      affiliation: CICERO Center for International Climate Research
+      orcid: 0000-0001-8590-6431
+    - name: Peters, Glen P.
+      affiliation: CICERO Center for International Climate Research
+      orcid: 0000-0001-7889-8568
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  visibility: public
+  intended_uses: >-
+    Historical national and global fossil CO2 emissions by fuel, for emissions accounting,
+    trend analysis and as a historical baseline for scenarios.
+  limitations: >-
+    Territorial emissions only, with no consumption-based or land-use change CO2.
+    International aviation and shipping are separate entries, not allocated to countries.
+    The latest year is a preliminary estimate.
+    Historical estimates are revised in each release, so compare across releases with care.
   resources:
-    # A resource type never moves between books, so it is stated once here.
-    raw:
+    emissions:
+      type: tabular
+    per_capita:
       type: tabular
 
 build:
   notebook: build.py
 
-# One entry per upstream version. `bookshelf record --version` picks one.
 books:
-  - version: "v0.1.0"
-    license: CC-BY-4.0
-    license_url: https://creativecommons.org/licenses/by/4.0/
+  - version: "2025v15"
     description: >-
-      The scaffolded example book.
-      Replace it with the first real version of GCP fossil CO2 emissions by country.
+      Initial 2025 release, consistent with the Global Carbon Budget 2025.
+      Adds 2024 and new estimates for Taiwan 1982 to 1989.
+    doi: 10.5281/zenodo.17417124
+    release_date: 2025-10-22
+    release_url: https://zenodo.org/records/17417124
+    methodology_url: https://zenodo.org/records/17417124/files/GCP%20fossilCO2%202025v15.pdf
+    citation: >-
+      Andrew, R. M., & Peters, G. P. (2025). The Global Carbon Project's fossil CO2 emissions dataset
+      (2025v15) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.17417124
+    license: CC-BY-4.0
     resources:
-      # A checked-in input needs no sha256.
-      # Replace it with `uri:` and the `sha256:` the fetch is checked against.
-      raw:
-        path: inputs/raw.csv
+      emissions:
+        uri: https://zenodo.org/api/records/17417124/files/GCB2025v15_MtCO2_flat.csv/content
+        sha256: 20650c19b394d91b6b31cddff2fbc9508bcdbbed7c3f93660336f2f655f367ff
+      per_capita:
+        uri: https://zenodo.org/api/records/17417124/files/GCB2025v15_percapita_flat.csv/content
+        sha256: 070bd03e0ee0611b59543ddc8c57536e36a942a7ef88127bde7f9f852da3b3c2
+  - version: "2026v11"
+    description: >-
+      Initial 2026 release. Adds 2025, new estimates of Canada's lime emissions 1923 to 1989,
+      pre-1950 oil trade for Argentina, and moves the USA source from the national inventory to CGS.
+    doi: 10.5281/zenodo.23667912
+    release_date: 2026-10-26
+    release_url: https://zenodo.org/records/23667912
+    methodology_url: https://zenodo.org/records/23667912/files/GCP%20fossilCO2%202026v11.pdf
+    citation: >-
+      Andrew, R. M., & Peters, G. P. (2026). The Global Carbon Project's fossil CO2 emissions dataset
+      (2026v11) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.23667912
+    license: CC-BY-4.0
+    resources:
+      emissions:
+        uri: https://zenodo.org/api/records/23667912/files/GCB2026v11_MtCO2_flat.csv/content
+        sha256: 51981027f2de992ed824c21f40a93784dc618db9348755d0c6e67441c921d30a
+      per_capita:
+        uri: https://zenodo.org/api/records/23667912/files/GCB2026v11_percapita_flat.csv/content
+        sha256: 41d317713acaab5d8b13f3945d520f407c4f5a701b43bb7404bf24f1332c74c6
