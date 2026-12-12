@@ -20,6 +20,7 @@ volume:
   update_cadence: annual
 
 defaults:
+<<<<<<< before updating
   title: "Global Carbon Budget: global sources and sinks"
   description: >-
     Yearly global CO2 budget from the Global Carbon Project: fossil and land-use change emissions,
@@ -27,6 +28,12 @@ defaults:
   publisher: Global Carbon Project
   publisher_url: https://globalcarbonbudget.org/
   homepage_url: https://globalcarbonbudget.org/
+=======
+  title: "Gcb Global Budget"
+  description: "National fossil CO2 emissions from the Global Carbon Project, by fuel, in absolute terms and per capita."
+  publisher: Climate Resource
+  visibility: public
+>>>>>>> after updating
   authors:
     - name: Friedlingstein, Pierre
       affiliation: University of Exeter
@@ -49,6 +56,10 @@ defaults:
 build:
   notebook: build-gcb-global-budget.py
 
+<<<<<<< before updating
+=======
+# One entry per upstream version. `bookshelf record --book` picks one.
+>>>>>>> after updating
 books:
   - version: "2025_v1.0"
     description: >-

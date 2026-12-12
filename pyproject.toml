@@ -3,10 +3,14 @@ name = "bookshelf-gcp-fossil-co2"
 version = "0.1.0"
 description = "National fossil CO2 emissions from the Global Carbon Project, by fuel, in absolute terms and per capita."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 dependencies = [
+<<<<<<< before updating
     "bookshelf[publish]>=1.0,<2",
     "openpyxl>=3.1.5",
+=======
+    "bookshelf[publish]>=1.3,<2",
+>>>>>>> after updating
     "pandas>=2.2",
 ]
 
