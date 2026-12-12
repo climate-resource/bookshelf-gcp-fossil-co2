@@ -16,6 +16,7 @@ volume:
   update_cadence: annual
 
 defaults:
+<<<<<<< before updating
   title: GCP fossil CO2 emissions by country
   description: >-
     National fossil CO2 emissions from the Global Carbon Project, by fuel
@@ -24,6 +25,12 @@ defaults:
   publisher: Global Carbon Project
   publisher_url: https://www.globalcarbonproject.org/
   homepage_url: https://doi.org/10.5281/zenodo.5569234
+=======
+  title: "GCP fossil CO2 emissions by country"
+  description: "National fossil CO2 emissions from the Global Carbon Project, by fuel, in absolute terms and per capita."
+  publisher: Climate Resource
+  visibility: public
+>>>>>>> after updating
   authors:
     - name: Andrew, Robbie M.
       affiliation: CICERO Center for International Climate Research
@@ -50,6 +57,10 @@ defaults:
 build:
   notebook: build.py
 
+<<<<<<< before updating
+=======
+# One entry per upstream version. `bookshelf record --book` picks one.
+>>>>>>> after updating
 books:
   - version: "2025v15"
     description: >-
